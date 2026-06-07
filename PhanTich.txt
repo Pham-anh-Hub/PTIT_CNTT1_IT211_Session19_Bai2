@@ -1,0 +1,4 @@
+Phần 1 - Phân tích
+
+Secret bị hardcode khiến khóa có nguy cơ lộ qua source code, còn thời hạn 30 ngày làm tăng “cửa sổ khai thác” nếu token bị đánh cắp.
+Với hệ thống giao dịch, hai lỗi này đều làm tăng rủi ro giả mạo token và truy cập trái phép.
